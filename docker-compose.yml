@@ -1,0 +1,10 @@
+services:
+  roguelike:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: roguelike-game:latest
+    container_name: roguelike-game
+    stdin_open: true
+    tty: true
+    restart: "no"
